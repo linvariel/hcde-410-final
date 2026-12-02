@@ -1,6 +1,33 @@
 # HCDE 410 Final Project
 Ariel Lin
+December 2026
 
 ## Summary
 
-This project investigates wildlife crossing data at Banff National Park from 2014 to 2017 using the [Wildlife Crossing Structures - Banff](https://open.canada.ca/data/en/dataset/6aa18934-5fec-4f12-8dd7-8356555d0576) and [Wildlife Mortality - Banff](https://open.canada.ca/data/en/dataset/d5fd45b9-7c70-4339-a68b-e60d7cbf42e8) open datasets to explore the crossing habits of different types of animals by season.
+This project investigates seasonal patterns in wildlife crossing data at Banff National Park from 2014 to 2017 using the [Wildlife Crossing Structures - Banff](https://open.canada.ca/data/en/dataset/d5fd45b9-7c70-4339-a68b-e60d7cbf42e8) open dataset. The goal is explore and visualize what crossing structure use by species and season look like within the years 2014 and 2017. 
+
+Contains information licensed under the Open Government Licence – Canada.e [Open Government Licence - Canada](https://open.canada.ca/en/open-government-licence-canada). 
+
+## Files
+[Final Report](Final Project/hcde-410-final/A7 Final Report.ipynb)
+
+## Related Work
+- [Brennan et al. (2022)](https://peerj.com/articles/14371/) documented physical characteristics of hundreds of wildlife crossing overpasses in North America, Europe, Asia, and Oceania. to examine the effectiveness of structures differing in width, length, and other characteristics. They found that wider overpasses that met expert guidelines were associated with increased passing rates, while overpasses that did not meet expert guidelines were less effective.
+- The [Western Transportation Institute](https://westerntransportationinstitute.org/wp-content/uploads/2016/08/4W1713_Executive_Summary.pdf) conducted a report for the Banff Wildlife Crossings Project in June 2009. In this report, they present total counts by species from 1996 to 2009 from monitoring 23 structures along the Trans-Canada Highway. They also found that there was a "fluctuation phase" or period of adaptation and learning for large mammals to use the structures. Road mortality rates were 50 to 100% lower in areas of the highway that included structures than areas that did not, and fencing paired with the structures increased crossing effectiveness.
+- [Clevenger (2001)](https://conbio.onlinelibrary.wiley.com/doi/10.1046/j.1523-1739.2000.00099-085.x) investigated factors influencing the effectiveness of wildlife underpasses in Banff National Park and found that
+  
+## License
+This project is for educational and academic research purposes under the [MIT License](Final Project/hcde-410-final/LICENSE).
+
+## Generative AI Usage Statement
+
+I really like your topic!! more research on global warming.
+
+I understand that you are exploring wildlife based on season, but I am not sure what question you are specfically takelling. I also think that there will be global warming impacts to the wildlife crosings. so maybe you can ask a question that directly addresses this?
+
+- summarize in a couple sentences
+- how to run it
+- cites each source
+- explains where to get it
+- points to the license file
+- explains any AI use
