@@ -4,13 +4,13 @@ December 2026
 
 ## Summary
 
-This project investigates human and animal population patterns in wildlife crossing data at Banff National Park from 2014 to 2017 using the [Wildlife Crossing Structures - Banff](https://open.canada.ca/data/en/dataset/d5fd45b9-7c70-4339-a68b-e60d7cbf42e8) open dataset. The goal is explore and visualize crossing structure use by species in relation to human presence within the years 2014 and 2017: does human presence on crossing structures affect wildlife usage? 
+This project investigates human and animal population patterns in wildlife crossing data at Banff National Park from 2014 to 2017 using the [Wildlife Crossing Structures - Banff](https://open.canada.ca/data/en/dataset/d5fd45b9-7c70-4339-a68b-e60d7cbf42e8) open dataset. The goal is to explore and visualize crossing structure use by species in relation to human presence within the years 2014 and 2017: does human presence on crossing structures affect wildlife usage? 
 
-Contains information licensed under the Open Government Licence – Canada.e [Open Government Licence - Canada](https://open.canada.ca/en/open-government-licence-canada). 
+Contains information licensed under the Open Government Licence – Canada [Open Government Licence - Canada](https://open.canada.ca/en/open-government-licence-canada). 
 
 ## Files
-[Final Report](Final Project/hcde-410-final/A7 Final Report.ipynb)
-[Dataset](Final Project/hcde-410-final/A7
+[Final Report]("Final Project/hcde-410-final/A7 Final Report.ipynb")
+[Dataset]("Final Project/hcde-410-final/A7")
 
 ## Related Work
 - [Brennan et al. (2022)](https://peerj.com/articles/14371/) documented physical characteristics of hundreds of wildlife crossing overpasses in North America, Europe, Asia, and Oceania. to examine the effectiveness of structures differing in width, length, and other characteristics. They found that wider overpasses that met expert guidelines were associated with increased passing rates, while overpasses that did not meet expert guidelines were less effective.
