@@ -10,7 +10,9 @@ Contains information licensed under the [Open Government Licence - Canada](https
 
 ## Files
 To view the project, open the Final Report file.
+
 [Final Report](https://github.com/linvariel/hcde-410-final/blob/main/A7%20Final%20Report.ipynb)
+
 [Dataset](https://github.com/linvariel/hcde-410-final/blob/main/banff_np_wildlife_crossing_structures_2014_2017.csv)
 
 ## Related Work
