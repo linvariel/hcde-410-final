@@ -9,6 +9,7 @@ This project investigates human and animal population patterns in wildlife cross
 Contains information licensed under the [Open Government Licence - Canada](https://open.canada.ca/en/open-government-licence-canada). 
 
 ## Files
+To view the project, open the Final Report file.
 [Final Report]("Final Project/hcde-410-final/A7 Final Report.ipynb")
 [Dataset]("Final Project/hcde-410-final/A7")
 
