@@ -27,6 +27,6 @@ This project is for educational and academic research purposes under the [MIT Li
 
 ## Generative AI Usage Statement
 
-OpenAI GPT-6 Sol in the University of Washington PURPLE ONEchat portal, was used to generate code frameworks. The actual data file and variables were not provided, which was a decision to ensure my understanding of how to use and manipulate the generated code. More details are available in the [Final Report](https://github.com/linvariel/hcde-410-final/blob/main/A7%20Final%20Report.ipynb)) file.
+OpenAI GPT-6 Sol in the University of Washington PURPLE ONEchat portal was used to generate code frameworks. The actual data file and variables were not provided, which was a decision to ensure understanding of how to use and manipulate the generated code. More details are available in the [Final Report](https://github.com/linvariel/hcde-410-final/blob/main/A7%20Final%20Report.ipynb)) file.
 
-No generative AI tools were used in any writing (including analysis and interpretation) or conducting background research for the report.
+Generative AI tools were not used directly in writing (including analysis and interpretation) or in conducting background research for the report, but were used to revise inconsistencies in wording and grammar issues that may have been missed through self-review. Claude Sonnet 5.5 Medium and the Grammarly extension (non-generative) were used for those purposes.
